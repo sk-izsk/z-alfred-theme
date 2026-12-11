@@ -1,6 +1,6 @@
 # z-alfred-theme
 
-Seventeen Alfred 6 themes with macOS fonts and a 546-point window. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
+Seventeen Alfred 6 themes with a 546-point window. Sixteen use ComicShannsMono Nerd Font Mono, and Terminal uses Menlo. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
 
 | Theme | Palette | Character |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Seventeen Alfred 6 themes with macOS fonts and a 546-point window. Open the [pre
 | [z-terminal](z-terminal.alfredappearance) | Near-black, phosphor green | Menlo typography, tight rows and square corners |
 | [z-blueprint](z-blueprint.alfredappearance) | Drafting blue, ivory, cyan | Small corners and precise spacing |
 | [z-porcelain](z-porcelain.alfredappearance) | Chalk white, slate, jade | Light with soft rounded corners |
-| [z-editorial](z-editorial.alfredappearance) | Newsprint, charcoal, oxblood | Large Georgia search field with system-font results |
+| [z-editorial](z-editorial.alfredappearance) | Newsprint, charcoal, oxblood | Large ComicShannsMono search field |
 | [z-plum](z-plum.alfredappearance) | Dusty purple, parchment, chartreuse | Broad rounded rows and generous spacing |
 | [z-mono](z-mono.alfredappearance) | Graphite, silver, white | Restrained grayscale hierarchy |
 | [z-frosted](z-frosted.alfredappearance) | Translucent charcoal, white | Rounded with native background blur |
@@ -46,7 +46,7 @@ Chalk white and slate with deep jade selection and soft corners.
 
 ### z-editorial
 
-Warm newsprint and oxblood selection with a larger Georgia search field.
+Warm newsprint and oxblood selection with a larger ComicShannsMono search field.
 
 [![z-editorial theme preview](assets/previews/z-editorial.png)](z-editorial.alfredappearance)
 
@@ -134,11 +134,11 @@ Requires macOS and Alfred 6 with the Powerpack. Double-click a `.alfredappearanc
 
 The sixteen colour themes use opaque surfaces, with individual corner radii, row spacing, selection colours and shortcut accents. Primary, secondary, shortcut and selected text were checked against their solid backgrounds at a minimum contrast ratio of 4.5 to 1. These checks cover colour pairs. Live native rendering and workflow sheets still need visual checks.
 
-Terminal uses Menlo throughout. Editorial uses Georgia for its search field. Both font families ship with macOS. The other themes use Alfred's System font. The gallery approximates native layout and font metrics. The six new themes passed file-format and colour-contrast validation, while native import and rendering remain unverified.
+Install **ComicShannsMono Nerd Font Mono** before importing these themes. All themes except Terminal use that family for search text, result titles, subtitles and shortcut hints. Terminal uses Menlo throughout. ComicShannsMono is a separately installed font. The font files are not bundled in this repository. If the family is missing, Alfred may substitute another font. The gallery approximates native layout and font metrics. The six new themes passed file-format and colour-contrast validation, while native import and rendering remain unverified.
 
 ## z-frosted
 
-The theme uses a 546-point window, a 28-point corner radius, system fonts and a 5% charcoal tint over Alfred's native dark visual effect. The lighter tint follows the requested less-frosted revision. The search field has a transparent background so it shares the window material. Results use a pale translucent highlight and bright text. The shape follows the supplied rounded-bar reference.
+The theme uses a 546-point window, a 28-point corner radius, ComicShannsMono typography and a 5% charcoal tint over Alfred's native dark visual effect. The lighter tint follows the requested less-frosted revision. The search field has a transparent background so it shares the window material. Results use a pale translucent highlight and bright text. The shape follows the supplied rounded-bar reference.
 
 In Appearance's theme editor, check the blur control in the upper left. Use the dark appearance and the native visual effect option available in your Alfred version. The exported theme includes `visualEffectMode: 2`, `blurMode: 0` and `appearanceMode: 0`, matching the bundled Alfred 6.0.6 **macOS Dark** theme. `window.blur: 0` is also present in that native-effect theme. Keep these mode fields together when editing.
 
