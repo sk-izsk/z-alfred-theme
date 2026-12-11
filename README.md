@@ -1,6 +1,6 @@
 # z-alfred-theme
 
-Eleven Alfred 6 themes with system fonts and a 780-point window. Open the [preview gallery](preview.html) in a browser to compare the ten colour themes. The gallery uses synthetic commands and approximates native Alfred rendering.
+Seventeen Alfred 6 themes with macOS fonts and a 780-point window. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
 
 | Theme | Palette | Character |
 | --- | --- | --- |
@@ -14,13 +14,127 @@ Eleven Alfred 6 themes with system fonts and a 780-point window. Open the [previ
 | [z-matcha](z-matcha.alfredappearance) | Pale sage, forest, moss | Soft light green |
 | [z-cobalt](z-cobalt.alfredappearance) | Royal blue, ice, sky | Saturated blue with pale selection |
 | [z-butter](z-butter.alfredappearance) | Buttercream, cocoa, blue | Warm light surface and blue selection |
+| [z-terminal](z-terminal.alfredappearance) | Near-black, phosphor green | Menlo typography, tight rows and square corners |
+| [z-blueprint](z-blueprint.alfredappearance) | Drafting blue, ivory, cyan | Small corners and precise spacing |
+| [z-porcelain](z-porcelain.alfredappearance) | Chalk white, slate, jade | Light with soft rounded corners |
+| [z-editorial](z-editorial.alfredappearance) | Newsprint, charcoal, oxblood | Large Georgia search field with system-font results |
+| [z-plum](z-plum.alfredappearance) | Dusty purple, parchment, chartreuse | Broad rounded rows and generous spacing |
+| [z-mono](z-mono.alfredappearance) | Graphite, silver, white | Restrained grayscale hierarchy |
 | [z-frosted](z-frosted.alfredappearance) | Translucent charcoal, white | Rounded with native background blur |
+
+## Theme previews
+
+Browser-rendered mockups using the gallery palettes, fonts and spacing. Alfred renders its own icons and layout. Each image links to the installable theme.
+
+### z-terminal
+
+Phosphor green on near-black, with Menlo throughout and compact square rows.
+
+[![z-terminal theme preview](assets/previews/z-terminal.png)](z-terminal.alfredappearance)
+
+### z-blueprint
+
+Drafting blue, ivory text and cyan selection with precise spacing.
+
+[![z-blueprint theme preview](assets/previews/z-blueprint.png)](z-blueprint.alfredappearance)
+
+### z-porcelain
+
+Chalk white and slate with deep jade selection and soft corners.
+
+[![z-porcelain theme preview](assets/previews/z-porcelain.png)](z-porcelain.alfredappearance)
+
+### z-editorial
+
+Warm newsprint and oxblood selection with a larger Georgia search field.
+
+[![z-editorial theme preview](assets/previews/z-editorial.png)](z-editorial.alfredappearance)
+
+### z-plum
+
+Dusty purple, parchment text and chartreuse selection with broad rounded rows.
+
+[![z-plum theme preview](assets/previews/z-plum.png)](z-plum.alfredappearance)
+
+### z-mono
+
+Graphite, silver and white with restrained grayscale hierarchy.
+
+[![z-mono theme preview](assets/previews/z-mono.png)](z-mono.alfredappearance)
+
+### z-ink
+
+Midnight blue, ice text and electric-lime selection.
+
+[![z-ink theme preview](assets/previews/z-ink.png)](z-ink.alfredappearance)
+
+### z-clay
+
+Espresso and cream with warm persimmon selection.
+
+[![z-clay theme preview](assets/previews/z-clay.png)](z-clay.alfredappearance)
+
+### z-orchid
+
+Aubergine and lavender with peach shortcut hints.
+
+[![z-orchid theme preview](assets/previews/z-orchid.png)](z-orchid.alfredappearance)
+
+### z-paper
+
+Warm ivory and ink with cobalt selection and small corners.
+
+[![z-paper theme preview](assets/previews/z-paper.png)](z-paper.alfredappearance)
+
+### z-tide
+
+Deep teal and pearl with seafoam selection and generous spacing.
+
+[![z-tide theme preview](assets/previews/z-tide.png)](z-tide.alfredappearance)
+
+### z-cherry
+
+Black cherry and cream with rose selection.
+
+[![z-cherry theme preview](assets/previews/z-cherry.png)](z-cherry.alfredappearance)
+
+### z-signal
+
+Graphite and white with tangerine selection and compact rows.
+
+[![z-signal theme preview](assets/previews/z-signal.png)](z-signal.alfredappearance)
+
+### z-matcha
+
+Pale sage and forest green with moss selection.
+
+[![z-matcha theme preview](assets/previews/z-matcha.png)](z-matcha.alfredappearance)
+
+### z-cobalt
+
+Royal blue and ice with pale sky-blue selection.
+
+[![z-cobalt theme preview](assets/previews/z-cobalt.png)](z-cobalt.alfredappearance)
+
+### z-butter
+
+Buttercream and cocoa with blue selection.
+
+[![z-butter theme preview](assets/previews/z-butter.png)](z-butter.alfredappearance)
+
+### z-frosted
+
+Translucent charcoal with native blur. This mockup uses an illustrative backdrop. Actual frost follows macOS compositing.
+
+[![z-frosted theme preview](assets/previews/z-frosted.png)](z-frosted.alfredappearance)
 
 ## Install
 
 Requires macOS and Alfred 6 with the Powerpack. Double-click a `.alfredappearance` file to import it and open its preview in Alfred Preferences. Alfred may select it immediately. Select any imported theme in Appearance to switch between them.
 
-The ten colour themes use opaque surfaces, with individual corner radii, row spacing, selection colours and shortcut accents. Primary, secondary, shortcut and selected text were checked against their solid backgrounds at a minimum contrast ratio of 4.5 to 1. These checks cover colour pairs. Live native rendering and workflow sheets still need visual checks.
+The sixteen colour themes use opaque surfaces, with individual corner radii, row spacing, selection colours and shortcut accents. Primary, secondary, shortcut and selected text were checked against their solid backgrounds at a minimum contrast ratio of 4.5 to 1. These checks cover colour pairs. Live native rendering and workflow sheets still need visual checks.
+
+Terminal uses Menlo throughout. Editorial uses Georgia for its search field. Both font families ship with macOS. The other themes use Alfred's System font. The gallery approximates native layout and font metrics. The six new themes passed file-format and colour-contrast validation, while native import and rendering remain unverified.
 
 ## z-frosted
 
