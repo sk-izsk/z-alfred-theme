@@ -1,0 +1,67 @@
+{
+  "alfredtheme": {
+    "name": "z-tide",
+    "credit": "izsk",
+    "search": {
+      "backgroundSelected": "#A9E5CEFF",
+      "paddingHorizontal": 12,
+      "spacing": 8,
+      "text": {
+        "size": 26,
+        "colorSelected": "#10383BFF",
+        "font": "System",
+        "color": "#F0F5EBFF"
+      },
+      "background": "#FFFFFF00",
+      "roundness": 20,
+      "paddingVertical": 8
+    },
+    "window": {
+      "color": "#10383BFF",
+      "paddingHorizontal": 12,
+      "width": 780,
+      "borderPadding": 0,
+      "borderColor": "#FFFFFF00",
+      "blur": 0,
+      "roundness": 26,
+      "paddingVertical": 10
+    },
+    "result": {
+      "textSpacing": 7,
+      "subtext": {
+        "size": 12,
+        "colorSelected": "#10383BFF",
+        "font": "System",
+        "color": "#B0CDC5FF"
+      },
+      "shortcut": {
+        "size": 14,
+        "colorSelected": "#10383BFF",
+        "font": "System",
+        "color": "#B0CDC5FF"
+      },
+      "backgroundSelected": "#A9E5CEFF",
+      "text": {
+        "size": 18,
+        "colorSelected": "#10383BFF",
+        "font": "System",
+        "color": "#F0F5EBFF"
+      },
+      "iconPaddingHorizontal": 8,
+      "roundness": 18,
+      "paddingVertical": 7,
+      "iconSize": 36
+    },
+    "blurMode": 0,
+    "visualEffectMode": 2,
+    "separator": {
+      "color": "#FFFFFF00",
+      "thickness": 0
+    },
+    "appearanceMode": 0,
+    "scrollbar": {
+      "color": "#B0CDC599",
+      "thickness": 3
+    }
+  }
+}

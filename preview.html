@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Alfred colour themes</title>
+<style>
+
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  background:#111318;
+  color:#edf0f7;
+  font-family:system-ui,-apple-system,sans-serif;
+  padding:40px 28px
+}
+main {
+  max-width:1240px;
+  margin:auto
+}
+h1 {
+  font-size:30px;
+  margin:0 0 10px;
+  font-weight:650
+}
+p {
+  color:#bfc7d5;
+  max-width:800px;
+  line-height:1.6;
+  margin:0 0 30px
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:32px 28px
+}
+.caption {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:12px
+}
+h2 {
+  font-size:16px;
+  margin:0
+}
+a {
+  font-size:13px;
+  color:#b4d3ff;
+  text-underline-offset:4px
+}
+a:focus-visible {
+  outline:2px solid #caFF70;
+  outline-offset:5px
+}
+.panel {
+  background:var(--surface);
+  color:var(--text);
+  border-radius:var(--radius);
+  padding:10px 12px;
+  box-shadow:0 12px 32px #0003;
+  border:1px solid #ffffff12
+}
+.search {
+  font-size:26px;
+  padding:8px 12px 16px
+}
+.row {
+  display:flex;
+  gap:12px;
+  align-items:center;
+  padding:var(--row-padding) 12px;
+  border-radius:var(--row-radius)
+}
+.row.selected {
+  background:var(--selected);
+  color:var(--selected-text)
+}
+.row>div {
+  min-width:0;
+  flex:1
+}
+strong {
+  font-size:16px;
+  font-weight:550;
+  display:block
+}
+small {
+  display:block;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.5;
+  margin-top:3px
+}
+.selected small,.selected .shortcut {
+  color:var(--selected-text)
+}
+.icon {
+  font-size:24px;
+  width:32px;
+  text-align:center;
+  flex-shrink:0
+}
+.shortcut {
+  font-size:13px;
+  color:var(--accent);
+  margin-left:auto;
+  white-space:nowrap
+}
+@media(max-width:760px) {
+  .grid {
+  grid-template-columns:1fr
+}
+body {
+  padding:24px 16px
+}
+
+}
+@media(prefers-reduced-motion:reduce) {
+  * {
+  scroll-behavior:auto
+}
+
+}
+
+</style></head><body><main><h1>Alfred colour themes</h1><p>Ten palettes for your everyday commands. These browser mockups use the theme colours and approximate the Alfred layout. Download a theme, then open the file to import it into Alfred 6. The system fonts and icons will render in Alfred's own style.</p><div class="grid"><article style="--surface:#101827;--text:#EAF2FF;--muted:#AFBED1;--selected:#CAFF70;--selected-text:#15220B;--accent:#AFBED1;--radius:18px;--row-radius:10px;--row-padding:9px">
+      <div class="caption"><h2>z-ink</h2><a href="z-ink.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#292320;--text:#F4EBDD;--muted:#C7B7AB;--selected:#F48463;--selected-text:#2B1B15;--accent:#C7B7AB;--radius:24px;--row-radius:16px;--row-padding:12px">
+      <div class="caption"><h2>z-clay</h2><a href="z-clay.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#241C32;--text:#E7DAFF;--muted:#BCAACF;--selected:#E7DAFF;--selected-text:#241C32;--accent:#FFC79B;--radius:24px;--row-radius:16px;--row-padding:11px">
+      <div class="caption"><h2>z-orchid</h2><a href="z-orchid.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#F3EFE6;--text:#252C36;--muted:#5D626A;--selected:#315DDA;--selected-text:#FFFFFF;--accent:#315DDA;--radius:10px;--row-radius:6px;--row-padding:10px">
+      <div class="caption"><h2>z-paper</h2><a href="z-paper.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#10383B;--text:#F0F5EB;--muted:#B0CDC5;--selected:#A9E5CE;--selected-text:#10383B;--accent:#B0CDC5;--radius:26px;--row-radius:18px;--row-padding:12px">
+      <div class="caption"><h2>z-tide</h2><a href="z-tide.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#281A23;--text:#FFF0E5;--muted:#D2B1BE;--selected:#FF9AAD;--selected-text:#281A23;--accent:#D2B1BE;--radius:22px;--row-radius:14px;--row-padding:11px">
+      <div class="caption"><h2>z-cherry</h2><a href="z-cherry.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#191B1E;--text:#F5F5F0;--muted:#B9BBBC;--selected:#FF9248;--selected-text:#24170C;--accent:#B9BBBC;--radius:10px;--row-radius:6px;--row-padding:8px">
+      <div class="caption"><h2>z-signal</h2><a href="z-signal.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#E7EBDD;--text:#263D32;--muted:#526657;--selected:#B9CBA5;--selected-text:#263D32;--accent:#263D32;--radius:22px;--row-radius:14px;--row-padding:11px">
+      <div class="caption"><h2>z-matcha</h2><a href="z-matcha.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#193CB8;--text:#EEF4FF;--muted:#D2E3FF;--selected:#8CCFFF;--selected-text:#112A6F;--accent:#D2E3FF;--radius:18px;--row-radius:10px;--row-padding:10px">
+      <div class="caption"><h2>z-cobalt</h2><a href="z-cobalt.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article><article style="--surface:#FFF1BF;--text:#3A3026;--muted:#6B5C46;--selected:#345BCC;--selected-text:#FFFFFF;--accent:#345BCC;--radius:20px;--row-radius:12px;--row-padding:11px">
+      <div class="caption"><h2>z-butter</h2><a href="z-butter.alfredappearance" download>Download theme</a></div>
+      <div class="panel"><div class="search">Find something</div>
+        <div class="row selected"><span class="icon" aria-hidden="true">⌘</span><div><strong>Workflow Keywords</strong><small>Find your installed workflow commands</small></div><span class="shortcut">↵</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">◷</span><div><strong>World Clock</strong><small>Compare your favourite time zones</small></div><span class="shortcut">⌘2</span></div>
+        <div class="row"><span class="icon" aria-hidden="true">♫</span><div><strong>Sound</strong><small>Choose an output device</small></div><span class="shortcut">⌘3</span></div>
+      </div>
+    </article></div></main></body></html>
