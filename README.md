@@ -1,6 +1,6 @@
 # z-alfred-theme
 
-Seventeen Alfred 6 themes with macOS fonts and a 780-point window. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
+Seventeen Alfred 6 themes with macOS fonts and a 546-point window. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
 
 | Theme | Palette | Character |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Terminal uses Menlo throughout. Editorial uses Georgia for its search field. Bot
 
 ## z-frosted
 
-The theme uses a 780-point window, a 28-point corner radius, system fonts and a 5% charcoal tint over Alfred's native dark visual effect. The lighter tint follows the requested less-frosted revision. The search field has a transparent background so it shares the window material. Results use a pale translucent highlight and bright text. The shape follows the supplied rounded-bar reference.
+The theme uses a 546-point window, a 28-point corner radius, system fonts and a 5% charcoal tint over Alfred's native dark visual effect. The lighter tint follows the requested less-frosted revision. The search field has a transparent background so it shares the window material. Results use a pale translucent highlight and bright text. The shape follows the supplied rounded-bar reference.
 
 In Appearance's theme editor, check the blur control in the upper left. Use the dark appearance and the native visual effect option available in your Alfred version. The exported theme includes `visualEffectMode: 2`, `blurMode: 0` and `appearanceMode: 0`, matching the bundled Alfred 6.0.6 **macOS Dark** theme. `window.blur: 0` is also present in that native-effect theme. Keep these mode fields together when editing.
 

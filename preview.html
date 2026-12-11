@@ -13,7 +13,7 @@ body {
   padding:40px 28px
 }
 main {
-  max-width:1240px;
+  max-width:1120px;
   margin:auto
 }
 h1 {
@@ -33,6 +33,7 @@ p {
   gap:32px 28px
 }
 .caption {
+  max-width:546px;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -53,6 +54,7 @@ a:focus-visible {
   outline-offset:5px
 }
 .panel {
+  max-width:546px;
   font-family:var(--panel-font, system-ui);
   background:var(--surface);
   color:var(--text);
@@ -82,11 +84,17 @@ a:focus-visible {
   flex:1
 }
 strong {
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
   font-size:var(--result-size, 16px);
   font-weight:550;
   display:block
 }
 small {
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
   display:block;
   color:var(--muted);
   font-size:12px;
@@ -137,6 +145,7 @@ body {
   background:linear-gradient(125deg, #17354f, #554067 45%, #17574f);
 }
 .frost-backdrop .panel {
+  max-width:546px;
   backdrop-filter:blur(22px);
 }
 </style></head><body><main><h1>Alfred colour themes</h1><p>Seventeen downloadable themes for your everyday commands. These browser mockups use the theme colours and approximate the Alfred layout. Download a theme, then open the file to import it into Alfred 6. The system fonts and icons will render in Alfred's own style.</p><section id="new-concepts" aria-labelledby="concept-heading">
