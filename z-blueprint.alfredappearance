@@ -9,7 +9,7 @@
       "text": {
         "size": 26,
         "colorSelected": "#103549FF",
-        "font": "System",
+        "font": "ComicShannsMono Nerd Font Mono",
         "color": "#F2F1DFFF"
       },
       "background": "#FFFFFF00",
@@ -31,20 +31,20 @@
       "subtext": {
         "size": 12,
         "colorSelected": "#103549FF",
-        "font": "System",
+        "font": "ComicShannsMono Nerd Font Mono",
         "color": "#BDD2DFFF"
       },
       "shortcut": {
         "size": 14,
         "colorSelected": "#103549FF",
-        "font": "System",
+        "font": "ComicShannsMono Nerd Font Mono",
         "color": "#BDD2DFFF"
       },
       "backgroundSelected": "#7CE1EFFF",
       "text": {
         "size": 18,
         "colorSelected": "#103549FF",
-        "font": "System",
+        "font": "ComicShannsMono Nerd Font Mono",
         "color": "#F2F1DFFF"
       },
       "iconPaddingHorizontal": 8,
