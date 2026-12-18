@@ -1,4 +1,4 @@
-"""Generate Monarch imports from the repository's Alfred themes.
+"""Generate Monarch imports from Alfred themes and original gradient palettes.
 
 Run with --check to verify committed exports without changing files.
 """
@@ -9,6 +9,32 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = Path(__file__).resolve().parent
+
+# slug, display name, appearance, background endpoints, text, secondary, accent
+GRADIENT_PALETTES = [
+    ('midnight-orchid', 'Midnight Orchid', 'dark', '#111827', '#352040',
+     '#F5EEF8', '#C3B7CE', '#C4A7E7'),
+    ('deep-ocean', 'Deep Ocean', 'dark', '#0B1628', '#123D42',
+     '#EAF4F2', '#AEC8C8', '#91DFC5'),
+    ('cherry-espresso', 'Cherry Espresso', 'dark', '#241B20', '#482334',
+     '#FFF0E5', '#CFB5BE', '#F2A6B3'),
+    ('northern-lights', 'Northern Lights', 'dark', '#171B38', '#163A35',
+     '#EDF5FF', '#B9CAD2', '#C5E89B'),
+    ('peach-cloud', 'Peach Cloud', 'light', '#FAE8DA', '#E8E2F2',
+     '#302C3D', '#61566E', '#7652A3'),
+    ('amber-smoke', 'Amber Smoke', 'dark', '#1C2027', '#4A3527',
+     '#FFF1D6', '#CDBDA7', '#E8B86D'),
+    ('arctic-dawn', 'Arctic Dawn', 'light', '#DDECF5', '#EAE3F6',
+     '#28354A', '#536079', '#6575B8'),
+    ('velvet-rose', 'Velvet Rose', 'dark', '#201827', '#513344',
+     '#FBEAF2', '#CDB2C3', '#E5A6BD'),
+    ('jade-mist', 'Jade Mist', 'light', '#DFEEE5', '#F4EBD8',
+     '#254236', '#526A5A', '#3D8068'),
+    ('solar-dusk', 'Solar Dusk', 'dark', '#26203F', '#593329',
+     '#FFF0DE', '#D3BBB1', '#F0B18A'),
+    ('moonstone', 'Moonstone', 'dark', '#252D3B', '#454054',
+     '#EDF0F7', '#BEC4D5', '#ACC5E9'),
+]
 
 
 def rgb(color):
@@ -108,6 +134,17 @@ def main():
                     highlightStyle='gradient', highlightEnd=themes['z-tide']['accent'])
     readable_highlights(gradient)
     themes[gradient['id']] = gradient
+
+    for slug, name, appearance, start, end, text, secondary, accent in GRADIENT_PALETTES:
+        theme = dict(themes['z-ink'])
+        theme.update(id=f'z-{slug}', name=name, appearance=appearance,
+                     backgroundStyle='gradient', background=start, backgroundEnd=end,
+                     backgroundOpacity=1, cornerRadius=24, text=text,
+                     secondaryText=secondary, placeholder=secondary,
+                     accent=accent, caret=accent, separator=accent + '24',
+                     highlightStyle='solid', highlight=accent, highlightEnd='')
+        readable_highlights(theme)
+        themes[theme['id']] = theme
 
     expected = {OUTPUT / f'{name}.json' for name in themes}
     if args.check and set(OUTPUT.glob('*.json')) != expected:

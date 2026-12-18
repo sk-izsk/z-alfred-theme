@@ -2,7 +2,7 @@
 
 Seventeen Alfred 6 themes with a 546-point window. Sixteen use ComicShannsMono Nerd Font Mono, and Terminal uses Menlo. Open the [preview gallery](preview.html) in a browser to compare all seventeen themes. The gallery uses synthetic commands and approximates native Alfred rendering.
 
-Monarch versions are available in [`monarch_theme`](monarch_theme/README.md): all seventeen palettes plus an Ink–Tide gradient variant, using Comic Sans MS with Menlo for Terminal.
+Twenty-nine Monarch themes are available in [`monarch_theme`](monarch_theme/README.md): all seventeen Alfred palettes, an Ink–Tide gradient variant and eleven original gradient palettes, using Comic Sans MS with Menlo for Terminal.
 
 | Theme | Palette | Character |
 | --- | --- | --- |
