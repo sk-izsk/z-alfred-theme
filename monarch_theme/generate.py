@@ -67,7 +67,7 @@ def convert(source):
         'cursor': 'line',
         'cursorBlink': 'default',
         'cursorGlow': False,
-        'font': result['text']['font'],
+        'font': 'Menlo' if source['name'] == 'z-terminal' else 'Comic Sans MS',
         'hidesActionBar': False,
         'highlight': compact(result['backgroundSelected']),
         'highlightEnd': '',
@@ -83,7 +83,9 @@ def convert(source):
         'rows': 'double',
         'secondaryText': compact(result['subtext']['color']),
         'separator': source['separator']['color'],
-        'showPrompt': True,
+        # Monarch 0.9.72 draws its placeholder above the typed-text baseline.
+        # Keep the idle field clean without shifting the actual search text.
+        'showPrompt': False,
         'showsSearchIcon': True,
         'text': compact(result['text']['color']),
     }

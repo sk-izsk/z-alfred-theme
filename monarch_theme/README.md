@@ -25,13 +25,15 @@ Monarch JSON imports based on the seventeen Alfred themes in the repository root
 
 ## Import and fonts
 
-Download a JSON file and import it through Monarch's theme settings. Install **ComicShannsMono Nerd Font Mono** first: every theme except Terminal sets Monarch's `font` to this exact family, matching the Alfred themes. Terminal sets `font` to **Menlo**. The font files are not bundled.
+Download a JSON file and import it through Monarch's theme settings. Every theme except Terminal sets Monarch's `font` to **Comic Sans MS**. Terminal sets `font` to **Menlo**. These fonts must be available on your Mac; the font files are not bundled. The Alfred themes continue to use their original fonts.
 
-The supplied format exposes one `font` setting. These files set it for the theme; whether Monarch applies it to the search field, action bar and other UI needs checking in the app. Native import, custom font resolution and rendering have not been verified.
+The supplied format exposes one `font` setting. Comic Sans MS was checked in Monarch 0.9.72's live search field, result titles, subtitles, detail pane and action bar using Butter. Typed search text aligns with the caret. Monarch still draws the empty-field placeholder too high, so `showPrompt` is disabled: an idle launcher shows the search icon and caret, and typing works normally. You can enable Prompt in the theme editor if you prefer the placeholder despite its alignment.
+
+The Ink–Tide gradient was also checked with Comic Sans MS, and Terminal was checked with Menlo in the live search field, result rows and action bar. These checks used the saved JSON files and a fresh Monarch launch. Other palettes and Frosted's native compositing still need individual visual checks.
 
 ## Mapping and limitations
 
-Window color, opacity and corner radius come from Alfred's window settings. Text and secondary text come from result titles and subtitles. Placeholder text uses the subtitle color; the caret and accent use the selection hue. Two-line rows preserve the title/subtitle layout shown by the Gruvbox sample. Search icons, prompts and the action bar stay enabled, with an empty prompt using Monarch's default text. Separators retain Alfred's transparent color.
+Window color, opacity and corner radius come from Alfred's window settings. Text and secondary text come from result titles and subtitles. Placeholder color retains the subtitle color for users who enable Prompt; the caret and accent use the selection hue. Two-line rows preserve the title/subtitle layout shown by the Gruvbox sample. Search icons and the action bar stay enabled. Separators retain Alfred's transparent color.
 
 The samples expose no selected-text color. Solid themes therefore retain their selection hue with the highest alpha that keeps primary and secondary text at a contrast ratio of at least 4.5:1 against the composited highlight. This can make highlights subtler than their Alfred counterparts. Accent colors retain the original full-strength hue.
 

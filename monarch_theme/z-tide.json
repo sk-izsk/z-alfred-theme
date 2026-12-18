@@ -10,7 +10,7 @@
   "cursor": "line",
   "cursorBlink": "default",
   "cursorGlow": false,
-  "font": "ComicShannsMono Nerd Font Mono",
+  "font": "Comic Sans MS",
   "hidesActionBar": false,
   "highlight": "#A9E5CE33",
   "highlightEnd": "",
@@ -26,7 +26,7 @@
   "rows": "double",
   "secondaryText": "#B0CDC5",
   "separator": "#FFFFFF00",
-  "showPrompt": true,
+  "showPrompt": false,
   "showsSearchIcon": true,
   "text": "#F0F5EB"
 }
