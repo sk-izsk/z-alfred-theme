@@ -20,7 +20,7 @@
   "id": "z-solar-dusk",
   "match": "",
   "matchStyle": "off",
-  "name": "Solar Dusk",
+  "name": "z-solar-dusk",
   "placeholder": "#D3BBB1",
   "prompt": "",
   "rows": "double",

@@ -25,21 +25,21 @@ Twenty-nine Monarch JSON imports: seventeen based on the Alfred themes in the re
 
 ## Original gradients
 
-These themes use the background endpoints, primary text and accents from the two concept sheets. Each has a rounded 24-point window, Comic Sans MS, detailed rows and a translucent accent-colored selection. Secondary text and selection opacity are chosen for readability; native Monarch layout may differ from the illustrated mockups.
+All themes use a `z-` prefix in Monarch so the collection is easy to identify. These gradients use the background endpoints, primary text and accents from the two concept sheets. Each has a rounded 24-point window, Comic Sans MS, detailed rows and a translucent accent-colored selection. Secondary text and selection opacity are chosen for readability; native Monarch layout may differ from the illustrated mockups.
 
 | Theme | Appearance | Background gradient |
 | --- | --- | --- |
-| [Midnight Orchid](z-midnight-orchid.json) | Dark | `#111827` → `#352040` |
-| [Deep Ocean](z-deep-ocean.json) | Dark | `#0B1628` → `#123D42` |
-| [Cherry Espresso](z-cherry-espresso.json) | Dark | `#241B20` → `#482334` |
-| [Northern Lights](z-northern-lights.json) | Dark | `#171B38` → `#163A35` |
-| [Peach Cloud](z-peach-cloud.json) | Light | `#FAE8DA` → `#E8E2F2` |
-| [Amber Smoke](z-amber-smoke.json) | Dark | `#1C2027` → `#4A3527` |
-| [Arctic Dawn](z-arctic-dawn.json) | Light | `#DDECF5` → `#EAE3F6` |
-| [Velvet Rose](z-velvet-rose.json) | Dark | `#201827` → `#513344` |
-| [Jade Mist](z-jade-mist.json) | Light | `#DFEEE5` → `#F4EBD8` |
-| [Solar Dusk](z-solar-dusk.json) | Dark | `#26203F` → `#593329` |
-| [Moonstone](z-moonstone.json) | Dark | `#252D3B` → `#454054` |
+| [z-midnight-orchid](z-midnight-orchid.json) | Dark | `#111827` → `#352040` |
+| [z-deep-ocean](z-deep-ocean.json) | Dark | `#0B1628` → `#123D42` |
+| [z-cherry-espresso](z-cherry-espresso.json) | Dark | `#241B20` → `#482334` |
+| [z-northern-lights](z-northern-lights.json) | Dark | `#171B38` → `#163A35` |
+| [z-peach-cloud](z-peach-cloud.json) | Light | `#FAE8DA` → `#E8E2F2` |
+| [z-amber-smoke](z-amber-smoke.json) | Dark | `#1C2027` → `#4A3527` |
+| [z-arctic-dawn](z-arctic-dawn.json) | Light | `#DDECF5` → `#EAE3F6` |
+| [z-velvet-rose](z-velvet-rose.json) | Dark | `#201827` → `#513344` |
+| [z-jade-mist](z-jade-mist.json) | Light | `#DFEEE5` → `#F4EBD8` |
+| [z-solar-dusk](z-solar-dusk.json) | Dark | `#26203F` → `#593329` |
+| [z-moonstone](z-moonstone.json) | Dark | `#252D3B` → `#454054` |
 
 ## Import and fonts
 

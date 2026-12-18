@@ -135,9 +135,9 @@ def main():
     readable_highlights(gradient)
     themes[gradient['id']] = gradient
 
-    for slug, name, appearance, start, end, text, secondary, accent in GRADIENT_PALETTES:
+    for slug, _label, appearance, start, end, text, secondary, accent in GRADIENT_PALETTES:
         theme = dict(themes['z-ink'])
-        theme.update(id=f'z-{slug}', name=name, appearance=appearance,
+        theme.update(id=f'z-{slug}', name=f'z-{slug}', appearance=appearance,
                      backgroundStyle='gradient', background=start, backgroundEnd=end,
                      backgroundOpacity=1, cornerRadius=24, text=text,
                      secondaryText=secondary, placeholder=secondary,

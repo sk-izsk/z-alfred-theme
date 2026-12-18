@@ -20,7 +20,7 @@
   "id": "z-amber-smoke",
   "match": "",
   "matchStyle": "off",
-  "name": "Amber Smoke",
+  "name": "z-amber-smoke",
   "placeholder": "#CDBDA7",
   "prompt": "",
   "rows": "double",
