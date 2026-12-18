@@ -20,7 +20,7 @@
   "id": "z-solar-dusk",
   "match": "",
   "matchStyle": "off",
-  "name": "z-solar-dusk",
+  "name": "z-solar-dusk-gradient",
   "placeholder": "#D3BBB1",
   "prompt": "",
   "rows": "double",

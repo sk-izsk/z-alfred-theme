@@ -137,7 +137,7 @@ def main():
 
     for slug, _label, appearance, start, end, text, secondary, accent in GRADIENT_PALETTES:
         theme = dict(themes['z-ink'])
-        theme.update(id=f'z-{slug}', name=f'z-{slug}', appearance=appearance,
+        theme.update(id=f'z-{slug}', name=f'z-{slug}-gradient', appearance=appearance,
                      backgroundStyle='gradient', background=start, backgroundEnd=end,
                      backgroundOpacity=1, cornerRadius=24, text=text,
                      secondaryText=secondary, placeholder=secondary,
